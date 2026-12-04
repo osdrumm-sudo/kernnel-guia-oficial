@@ -19,7 +19,7 @@ Fecha: 10 de noviembre de 2026
 - No tocar correo ni TXT/MX/otros servicios; registrar y validar el DNS real antes de cualquier cambio.
 
 ## Secuencia coordinada
-1. Comprobar respaldo JSON real de canciones de Kernnel y conservarlo fuera del navegador antes del cambio.
+1. Comprobar respaldo JSON real de canciones de Metriqa y conservarlo fuera del navegador antes del cambio.
 2. Verificar dominio en GitHub (TXT proporcionado por GitHub), y respaldar la configuración vigente de Cloudflare.
 3. Migrar manual al subdominio, liberando `kernnel.app` del repositorio de manual.
 4. Configurar el apex para la app y su repositorio.

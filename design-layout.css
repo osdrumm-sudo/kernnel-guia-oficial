@@ -1,4 +1,4 @@
-/* Manual Kernnel: la misma identidad de la aplicación, orientada a lectura. */
+/* Manual Metriqa: la misma identidad de la aplicación, orientada a lectura. */
 body{margin:20px 22px 0 102px;color:var(--ink)}
 .site-header{top:12px;background:var(--raised);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);backdrop-filter:none}
 .header-content{padding:18px 24px;min-height:80px;gap:20px;flex-wrap:wrap}.identity strong{font-size:23px;letter-spacing:-.03em}.identity small{color:var(--muted);font-size:9px;letter-spacing:.12em}.identity-icon{display:none}.header-links{display:none}.header-content>.theme-tools{margin-left:auto}
@@ -16,3 +16,14 @@ body{margin:20px 22px 0 102px;color:var(--ink)}
 @media(max-width:1150px){.header-content{gap:12px}.identity{min-width:180px}.site-layout{grid-template-columns:200px minmax(0,1fr);gap:24px;padding:0 8px}.side-nav{top:170px;height:calc(100vh - 180px)}.tutorial-grid,.info-columns{grid-template-columns:1fr}}
 @media(max-width:760px){body{margin:10px}.site-header{position:relative;top:0}.header-content{padding:16px 12px;gap:14px}.identity{min-width:0;flex:1}.identity strong{font-size:22px}.identity small{font-size:8px}.header-content>.theme-tools{order:3;width:100%;margin:0}.theme-tools select{flex:1}.launch-small{font-size:11px;padding:10px}.site-layout{display:block;padding:0 5px}.side-nav{position:relative;top:0;height:auto;border-right:0;border-bottom:1px solid var(--border);padding:14px 0;overflow-x:auto;flex-direction:row;gap:6px}.side-nav a{flex:0 0 auto;white-space:nowrap;padding:9px 12px;background:var(--panel)}.side-label,.side-note{display:none}.hero{padding:34px 0}.section{padding:35px 0;scroll-margin-top:20px}.manual-item{scroll-margin-top:20px}.manual-body{padding:20px}.manual-item>summary{padding:16px 12px}.feature-grid{grid-template-columns:1fr}.view-cards{gap:9px}.view-card{padding:17px 8px}.view-card strong{font-size:15px}.view-card span{font-size:12px}.hero-actions{gap:16px;flex-wrap:wrap}.section h2{font-size:28px}}
 @media print{.site-header,.side-nav{display:none}.site-layout{display:block}.manual-item,.feature,.tutorial,.info-panel{box-shadow:none;break-inside:avoid}.manual-body{display:block}.section{padding:20px 0}}
+
+:root[data-theme="amber"]:not([data-contrast="true"]){
+ --bg:#171615;--panel:#282523;--panel2:#302b28;--ink:#f1ebe4;--muted:#c1b6aa;
+ --border:#51483f;--accent:#e4b375;--accent-ink:#251b12;--active:#efbf80;
+ --soft:#453529;--danger:#eca599;--gold:#e6be82;--staff:#71645b;
+ --shadow:0 10px 26px #06050455,0 1px 1px #f9e4be12;
+ --raised:linear-gradient(145deg,#302b27,#25221f);--rail:#211e1c;--rail-ink:#eee7df;
+ color-scheme:dark;
+}
+
+:root[data-theme="amber"] .launch{border-radius:11px;min-height:44px}
